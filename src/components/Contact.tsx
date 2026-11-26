@@ -194,7 +194,7 @@ export default function Contact() {
 
             {/* LinkedIn */}
             <a 
-              href="https://www.linkedin.com/in/juan-camilo-amorocho-murillo-790a943a0"
+              href="https://www.linkedin.com/in/juanamorocho/"
               target="_blank"
               rel="noopener noreferrer"
               className="card-futuristic p-6 flex items-center space-x-4 hover:scale-[1.02] transition-transform duration-300 group"

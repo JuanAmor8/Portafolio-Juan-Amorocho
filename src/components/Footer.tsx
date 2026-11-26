@@ -44,7 +44,7 @@ export default function Footer() {
               </svg>
             </a>
             <a 
-              href="https://www.linkedin.com/in/juan-camilo-amorocho-murillo-790a943a0" 
+              href="https://www.linkedin.com/in/juanamorocho/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-dark-500 hover:text-accent-cyan transition-colors duration-300"
