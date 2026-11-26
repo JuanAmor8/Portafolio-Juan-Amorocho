@@ -91,7 +91,7 @@ const TechIcons: Record<string, JSX.Element> = {
       <path fill="#003A2B" d="M59.448 0h20.93v96.88c-10.737 2.04-18.626 2.855-27.215 2.855-25.583 0-38.96-11.555-38.96-33.663 0-21.297 14.379-35.076 36.614-35.076 3.263 0 5.724.203 8.63.814V0zm0 49.885c-2.347-.612-4.29-.816-6.636-.816-10.8 0-17.042 6.636-17.042 18.23 0 11.352 5.927 17.627 16.838 17.627 2.208 0 3.952-.102 6.84-.51V49.885zM113.07 32.6v51.162c0 16.695-1.296 24.702-5.205 31.648-3.648 6.64-8.45 10.8-18.366 15.398l-19.453-9.18c9.916-4.29 14.71-8.04 17.972-13.97 3.37-6.03 4.493-13.063 4.493-30.852V32.6h20.56zM92.54 0h20.56v20.46H92.54V0z"/>
     </svg>
   ),
-  Spring: (
+  'Spring Boot': (
     <svg viewBox="0 0 128 128" className="w-10 h-10">
       <path fill="#68BD45" d="M116.452 6.643a59.104 59.104 0 01-6.837 12.136A64.249 64.249 0 0064.205-.026C28.984-.026 0 28.958 0 64.179a64.08 64.08 0 0019.088 45.678l.252.252c18.16 18.16 42.511 28.14 68.476 28.14 31.391 0 60.22-16.927 75.632-44.217.466-.827.906-1.665 1.319-2.517-3.446 1.96-7.122 3.518-10.956 4.643z"/>
     </svg>
@@ -137,97 +137,18 @@ const TechIcons: Record<string, JSX.Element> = {
       <path fill="#fff" d="M36.5 36.5h18v55h-18zm37 0h18v55h-18zm-18.5 18h18v18h-18zm37 0h18v18h-18z"/>
     </svg>
   ),
-  Wireshark: (
-    <svg viewBox="0 0 128 128" className="w-10 h-10">
-      <circle cx="64" cy="64" r="60" fill="#1679A7"/>
-      <path fill="#fff" d="M64 20c-24.3 0-44 19.7-44 44s19.7 44 44 44 44-19.7 44-44-19.7-44-44-44zm0 80c-19.9 0-36-16.1-36-36s16.1-36 36-36 36 16.1 36 36-16.1 36-36 36z"/>
-    </svg>
-  ),
-  // Cryptography Icons
-  DES: (
-    <svg viewBox="0 0 128 128" className="w-10 h-10">
-      <rect x="10" y="10" width="108" height="108" rx="12" fill="#2D3748"/>
-      <path d="M32 40h64M32 64h64M32 88h64" stroke="#68D391" strokeWidth="4" strokeLinecap="round"/>
-      <circle cx="40" cy="40" r="6" fill="#68D391"/>
-      <circle cx="88" cy="64" r="6" fill="#68D391"/>
-      <circle cx="56" cy="88" r="6" fill="#68D391"/>
-    </svg>
-  ),
-  IDEA: (
-    <svg viewBox="0 0 128 128" className="w-10 h-10">
-      <rect x="10" y="10" width="108" height="108" rx="12" fill="#1A365D"/>
-      <path d="M30 64L64 30L98 64L64 98Z" fill="none" stroke="#63B3ED" strokeWidth="4"/>
-      <circle cx="64" cy="64" r="12" fill="#63B3ED"/>
-      <path d="M64 40v-10M64 98v-10M40 64h-10M98 64h-10" stroke="#63B3ED" strokeWidth="3"/>
-    </svg>
-  ),
-  AES: (
-    <svg viewBox="0 0 128 128" className="w-10 h-10">
-      <rect x="10" y="10" width="108" height="108" rx="12" fill="#22543D"/>
-      <rect x="30" y="30" width="68" height="68" rx="4" fill="none" stroke="#48BB78" strokeWidth="3"/>
-      <rect x="42" y="42" width="44" height="44" rx="2" fill="none" stroke="#48BB78" strokeWidth="2"/>
-      <rect x="54" y="54" width="20" height="20" fill="#48BB78"/>
-      <text x="64" y="69" textAnchor="middle" fill="#22543D" fontSize="12" fontWeight="bold">256</text>
-    </svg>
-  ),
-  RSA: (
-    <svg viewBox="0 0 128 128" className="w-10 h-10">
-      <rect x="10" y="10" width="108" height="108" rx="12" fill="#553C9A"/>
-      <circle cx="44" cy="64" r="18" fill="none" stroke="#B794F4" strokeWidth="3"/>
-      <circle cx="84" cy="64" r="18" fill="none" stroke="#B794F4" strokeWidth="3"/>
-      <path d="M62 64h4" stroke="#B794F4" strokeWidth="3"/>
-      <text x="44" y="68" textAnchor="middle" fill="#B794F4" fontSize="10" fontWeight="bold">P</text>
-      <text x="84" y="68" textAnchor="middle" fill="#B794F4" fontSize="10" fontWeight="bold">Q</text>
-    </svg>
-  ),
-  'Diffie-Hellman': (
-    <svg viewBox="0 0 128 128" className="w-10 h-10">
-      <rect x="10" y="10" width="108" height="108" rx="12" fill="#744210"/>
-      <circle cx="40" cy="64" r="16" fill="#F6AD55"/>
-      <circle cx="88" cy="64" r="16" fill="#F6AD55"/>
-      <path d="M56 64C64 50 64 78 72 64" stroke="#F6AD55" strokeWidth="3" fill="none"/>
-      <text x="40" y="68" textAnchor="middle" fill="#744210" fontSize="10" fontWeight="bold">A</text>
-      <text x="88" y="68" textAnchor="middle" fill="#744210" fontSize="10" fontWeight="bold">B</text>
-    </svg>
-  ),
-  MD5: (
-    <svg viewBox="0 0 128 128" className="w-10 h-10">
-      <rect x="10" y="10" width="108" height="108" rx="12" fill="#742A2A"/>
-      <rect x="28" y="44" width="72" height="40" rx="4" fill="none" stroke="#FC8181" strokeWidth="3"/>
-      <text x="64" y="70" textAnchor="middle" fill="#FC8181" fontSize="16" fontWeight="bold">128</text>
-      <path d="M64 28v16M64 84v16" stroke="#FC8181" strokeWidth="3"/>
-    </svg>
-  ),
-  'SHA-1': (
-    <svg viewBox="0 0 128 128" className="w-10 h-10">
-      <rect x="10" y="10" width="108" height="108" rx="12" fill="#234E52"/>
-      <rect x="28" y="44" width="72" height="40" rx="4" fill="none" stroke="#4FD1C5" strokeWidth="3"/>
-      <text x="64" y="70" textAnchor="middle" fill="#4FD1C5" fontSize="16" fontWeight="bold">160</text>
-      <path d="M64 28v16M64 84v16" stroke="#4FD1C5" strokeWidth="3"/>
-    </svg>
-  ),
-  'SHA-256': (
-    <svg viewBox="0 0 128 128" className="w-10 h-10">
-      <rect x="10" y="10" width="108" height="108" rx="12" fill="#1A365D"/>
-      <rect x="28" y="44" width="72" height="40" rx="4" fill="none" stroke="#90CDF4" strokeWidth="3"/>
-      <text x="64" y="70" textAnchor="middle" fill="#90CDF4" fontSize="16" fontWeight="bold">256</text>
-      <path d="M64 28v16M64 84v16" stroke="#90CDF4" strokeWidth="3"/>
-      <circle cx="40" cy="28" r="4" fill="#90CDF4"/>
-      <circle cx="88" cy="28" r="4" fill="#90CDF4"/>
-    </svg>
-  ),
 };
 
 const skillCategories = [
   {
-    key: 'frontend',
-    title: { es: 'Frontend', en: 'Frontend' },
+    key: 'languages',
+    title: { es: 'Lenguajes', en: 'Languages' },
     skills: [
-      { name: 'React', level: 4 },
-      { name: 'Next.js', level: 4 },
-      { name: 'Tailwind', level: 5 },
-      { name: 'HTML5', level: 5 },
-      { name: 'CSS3', level: 4 },
+      { name: 'TypeScript', level: 4 },
+      { name: 'JavaScript', level: 5 },
+      { name: 'Python', level: 4 },
+      { name: 'Java', level: 4 },
+      { name: 'SQL', level: 4 },
     ],
   },
   {
@@ -236,60 +157,60 @@ const skillCategories = [
     skills: [
       { name: 'Node.js', level: 4 },
       { name: 'Express', level: 4 },
-      { name: 'Django', level: 3 },
-      { name: 'Spring', level: 3 },
+      { name: 'FastAPI', level: 4 },
+      { name: 'Django', level: 4 },
+      { name: 'Spring Boot', level: 3 },
+      { name: 'WebSockets', level: 3 },
     ],
   },
   {
-    key: 'database',
-    title: { es: 'Database', en: 'Database' },
+    key: 'frontend',
+    title: { es: 'Frontend', en: 'Frontend' },
     skills: [
-      { name: 'MySQL', level: 4 },
-      { name: 'PostgreSQL', level: 4 },
-      { name: 'MongoDB', level: 3 },
+      { name: 'Next.js', level: 4 },
+      { name: 'React', level: 4 },
+      { name: 'Tailwind', level: 5 },
+      { name: 'shadcn/ui', level: 4 },
+      { name: 'HTMX', level: 3 },
+      { name: 'Zustand', level: 3 },
     ],
   },
   {
-    key: 'tools',
-    title: { es: 'Tools', en: 'Tools' },
+    key: 'data',
+    title: { es: 'Datos', en: 'Data' },
+    skills: [
+      { name: 'PostgreSQL', level: 4 },
+      { name: 'Prisma', level: 4 },
+      { name: 'MySQL', level: 4 },
+      { name: 'MongoDB', level: 3 },
+      { name: 'Airflow', level: 3 },
+      { name: 'PySpark', level: 3 },
+      { name: 'dbt', level: 3 },
+      { name: 'Power BI', level: 3 },
+    ],
+  },
+  {
+    key: 'ml',
+    title: { es: 'Machine Learning', en: 'Machine Learning' },
+    skills: [
+      { name: 'Scikit-learn', level: 3 },
+      { name: 'Pandas', level: 4 },
+      { name: 'NumPy', level: 4 },
+      { name: 'Deep Learning (CNN)', level: 3 },
+    ],
+  },
+  {
+    key: 'devops',
+    title: { es: 'Pruebas y DevOps', en: 'Testing & DevOps' },
     skills: [
       { name: 'Git', level: 5 },
-      { name: 'GitHub', level: 5 },
-      { name: 'Docker', level: 3 },
+      { name: 'GitHub Actions', level: 4 },
+      { name: 'Docker', level: 4 },
       { name: 'AWS', level: 3 },
-    ],
-  },
-  {
-    key: 'languages',
-    title: { es: 'Languages', en: 'Languages' },
-    skills: [
-      { name: 'Java', level: 4 },
-      { name: 'Python', level: 4 },
-      { name: 'JavaScript', level: 5 },
-      { name: 'TypeScript', level: 4 },
-      { name: 'SQL', level: 4 },
-    ],
-  },
-  {
-    key: 'cryptography',
-    title: { es: 'Criptografía', en: 'Cryptography' },
-    skills: [
-      { name: 'AES', level: 4 },
-      { name: 'DES', level: 4 },
-      { name: 'IDEA', level: 3 },
-      { name: 'RSA', level: 4 },
-      { name: 'Diffie-Hellman', level: 4 },
-      { name: 'SHA-256', level: 4 },
-      { name: 'SHA-1', level: 4 },
-      { name: 'MD5', level: 4 },
-    ],
-  },
-  {
-    key: 'other',
-    title: { es: 'Otros', en: 'Other' },
-    skills: [
-      { name: 'Pandas', level: 4 },
-      { name: 'Wireshark', level: 3 },
+      { name: 'Vercel', level: 4 },
+      { name: 'Vitest', level: 4 },
+      { name: 'Playwright', level: 4 },
+      { name: 'pytest', level: 4 },
     ],
   },
 ];
@@ -303,7 +224,7 @@ function LevelIndicator({ level }: { level: number }) {
           key={i}
           className={`w-6 h-2 rounded-full transition-all duration-300 ${
             i <= level
-              ? 'bg-gradient-to-r from-fuchsia-500 to-violet-500'
+              ? 'bg-gradient-to-r from-accent-cyan to-primary-500'
               : 'bg-dark-700'
           }`}
         />
@@ -314,7 +235,7 @@ function LevelIndicator({ level }: { level: number }) {
 
 export default function Skills() {
   const { t, language } = useLanguage();
-  const [activeCategory, setActiveCategory] = useState('frontend');
+  const [activeCategory, setActiveCategory] = useState(skillCategories[0].key);
 
   const currentCategory = skillCategories.find(c => c.key === activeCategory);
 
@@ -324,9 +245,10 @@ export default function Skills() {
         {/* Section Header */}
         <div className="mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            Skills & Technologies
+            {t.skills.title}
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-fuchsia-500 to-violet-500 rounded-full" />
+          <p className="text-dark-400 mb-4">{t.skills.subtitle}</p>
+          <div className="w-24 h-1 bg-gradient-to-r from-accent-cyan to-primary-500 rounded-full" />
         </div>
 
         {/* Skills Layout */}
@@ -340,7 +262,7 @@ export default function Skills() {
                   onClick={() => setActiveCategory(category.key)}
                   className={`w-full text-left px-4 py-3 rounded-lg transition-all duration-300 ${
                     activeCategory === category.key
-                      ? 'bg-dark-800/50 border-l-4 border-fuchsia-500 text-white'
+                      ? 'bg-dark-800/50 border-l-4 border-primary-500 text-white'
                       : 'text-dark-400 hover:text-white hover:bg-dark-800/30'
                   }`}
                 >
@@ -356,7 +278,7 @@ export default function Skills() {
               {currentCategory?.skills.map((skill, index) => (
                 <div
                   key={skill.name}
-                  className="bg-dark-900/50 border border-dark-700/50 rounded-xl p-5 hover:border-fuchsia-500/30 transition-all duration-300 hover:bg-dark-800/50"
+                  className="bg-dark-900/50 border border-dark-700/50 rounded-xl p-5 hover:border-primary-500/30 transition-all duration-300 hover:bg-dark-800/50"
                   style={{ animationDelay: `${index * 50}ms` }}
                 >
                   <div className="flex items-center gap-4">

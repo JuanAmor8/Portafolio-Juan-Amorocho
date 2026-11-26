@@ -2,6 +2,11 @@ import { useLanguage } from '../i18n/LanguageContext';
 
 export default function About() {
   const { t } = useLanguage();
+  const stats = [
+    { value: '4.0', label: t.about.statGpa },
+    { value: '5+', label: t.about.statProjects },
+    { value: 'C1', label: t.about.statEnglish },
+  ];
 
   return (
     <section id="about" className="py-20 lg:py-32 relative">
@@ -33,13 +38,13 @@ export default function About() {
                 <div className="font-mono text-sm space-y-2">
                   <p><span className="text-purple-400">const</span> <span className="text-accent-cyan">developer</span> = {'{'}</p>
                   <p className="pl-4"><span className="text-primary-400">name</span>: <span className="text-green-400">"Juan Amorocho"</span>,</p>
-                  <p className="pl-4"><span className="text-primary-400">role</span>: <span className="text-green-400">"Full Stack Developer"</span>,</p>
-                  <p className="pl-4"><span className="text-primary-400">semester</span>: <span className="text-orange-400">8</span>,</p>
+                  <p className="pl-4"><span className="text-primary-400">role</span>: <span className="text-green-400">"Software & Data Engineer"</span>,</p>
+                  <p className="pl-4"><span className="text-primary-400">gpa</span>: <span className="text-orange-400">4.0</span>,</p>
                   <p className="pl-4"><span className="text-primary-400">location</span>: <span className="text-green-400">"Colombia"</span>,</p>
                   <p className="pl-4"><span className="text-primary-400">bilingual</span>: <span className="text-accent-cyan">true</span>,</p>
-                  <p className="pl-4"><span className="text-primary-400">english</span>: <span className="text-green-400">"B2+"</span>,</p>
+                  <p className="pl-4"><span className="text-primary-400">english</span>: <span className="text-green-400">"C1"</span>,</p>
                   <p className="pl-4"><span className="text-primary-400">available</span>: <span className="text-accent-cyan">true</span>,</p>
-                  <p className="pl-4"><span className="text-primary-400">passion</span>: <span className="text-green-400">"Building digital solutions"</span></p>
+                  <p className="pl-4"><span className="text-primary-400">passion</span>: <span className="text-green-400">"Software & data you can trust"</span></p>
                   <p>{'}'}</p>
                 </div>
 
@@ -68,18 +73,12 @@ export default function About() {
 
             {/* Stats */}
             <div className="grid grid-cols-3 gap-4 pt-8">
-              <div className="card-futuristic p-4 text-center">
-                <div className="text-3xl font-display font-bold text-gradient">8°</div>
-                <div className="text-dark-400 text-sm mt-1">Semestre</div>
-              </div>
-              <div className="card-futuristic p-4 text-center">
-                <div className="text-3xl font-display font-bold text-gradient">21+</div>
-                <div className="text-dark-400 text-sm mt-1">Repositorios</div>
-              </div>
-              <div className="card-futuristic p-4 text-center">
-                <div className="text-3xl font-display font-bold text-gradient">10+</div>
-                <div className="text-dark-400 text-sm mt-1">Tecnologías</div>
-              </div>
+              {stats.map((stat) => (
+                <div key={stat.label} className="card-futuristic p-4 text-center">
+                  <div className="text-3xl font-display font-bold text-gradient">{stat.value}</div>
+                  <div className="text-dark-400 text-sm mt-1">{stat.label}</div>
+                </div>
+              ))}
             </div>
           </div>
         </div>

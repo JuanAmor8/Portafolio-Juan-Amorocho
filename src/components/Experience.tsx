@@ -4,22 +4,22 @@ const educationData = {
   es: [
     {
       id: 1,
-      title: 'Ingeniería de Sistemas / Software',
-      institution: 'Universidad ICESI',
+      title: 'Ingeniería de Sistemas',
+      institution: 'Universidad Icesi',
       location: 'Cali, Colombia',
-      period: '2022 - Actual',
-      description: 'Estudiante de 8° semestre con enfoque en desarrollo de software, arquitectura de sistemas y soluciones tecnológicas innovadoras.',
+      period: 'May 2022 – 2027 (esperado)',
+      description: 'Último año. Promedio acumulado 4,0/5,0 y Cuadro de Honor en los semestres VI y VIII.',
       current: true,
     },
   ],
   en: [
     {
       id: 1,
-      title: 'Systems / Software Engineering',
-      institution: 'ICESI University',
+      title: 'B.Sc. in Systems Engineering',
+      institution: 'Universidad Icesi',
       location: 'Cali, Colombia',
-      period: '2022 - Present',
-      description: '8th semester student focused on software development, systems architecture, and innovative technological solutions.',
+      period: 'May 2022 – 2027 (expected)',
+      description: 'Final year. Cumulative GPA 4.0/5.0 and Honor Roll in the 6th and 8th semesters.',
       current: true,
     },
   ],
@@ -29,61 +29,52 @@ const workData = {
   es: [
     {
       id: 1,
-      title: 'Desarrollador Freelance',
-      company: 'Independiente',
-      period: '2022 - Actual',
-      description: 'Desarrollo y mantenimiento de páginas web. Trabajo en diversos proyectos incluyendo sostenimiento de sitios web y creación de soluciones digitales personalizadas.',
+      title: 'Monitor de Desarrollo de Software',
+      company: 'Centro de Investigación, Universidad Icesi',
+      period: '2026 – Actualidad',
+      description: 'Desarrollo el cotizador web del Laboratorio de Inmunología, que reemplaza un proceso manual en Excel, con Next.js, TypeScript, PostgreSQL y Prisma. Automatizo pruebas y CI en GitHub Actions, despliego en Vercel y levanto requerimientos con la directora del laboratorio en reuniones semanales.',
+      current: true,
+    },
+    {
+      id: 2,
+      title: 'Desarrollador Full Stack Freelance',
+      company: 'Independiente, Cali',
+      period: '2022 – Actualidad',
+      description: 'Desarrollo y mantengo aplicaciones web para clientes de diversas industrias con React, Next.js, Django y Node.js; he llevado más de 5 proyectos desde los requerimientos hasta producción.',
       current: true,
     },
   ],
   en: [
     {
       id: 1,
-      title: 'Freelance Developer',
-      company: 'Independent',
-      period: '2022 - Present',
-      description: 'Web development and maintenance. Working on various projects including website support and creation of custom digital solutions.',
+      title: 'Software Developer (Student Assistant)',
+      company: 'Research Center, Universidad Icesi',
+      period: '2026 – Present',
+      description: "I develop the Immunology Lab's web-based quoting tool, replacing a manual Excel process, with Next.js, TypeScript, PostgreSQL and Prisma. I automate tests and CI in GitHub Actions, deploy to Vercel and gather requirements with the lab director in weekly meetings.",
+      current: true,
+    },
+    {
+      id: 2,
+      title: 'Freelance Full Stack Developer',
+      company: 'Self-employed, Cali',
+      period: '2022 – Present',
+      description: 'I build and maintain web applications for clients across industries with React, Next.js, Django and Node.js; delivered 5+ projects from requirements to production.',
       current: true,
     },
   ],
 };
 
-const certificationsData = {
-  es: [
-    {
-      id: 1,
-      title: 'Scrum Foundation Professional Certification',
-      issuer: 'CertiProf',
-      year: '2024',
-    },
-    {
-      id: 2,
-      title: 'Introducción a MongoDB',
-      issuer: 'MongoDB University',
-      year: '2024',
-    },
-  ],
-  en: [
-    {
-      id: 1,
-      title: 'Scrum Foundation Professional Certification',
-      issuer: 'CertiProf',
-      year: '2024',
-    },
-    {
-      id: 2,
-      title: 'Introduction to MongoDB',
-      issuer: 'MongoDB University',
-      year: '2024',
-    },
-  ],
-};
+const certifications = [
+  { id: 1, title: 'Qversity — Data Engineering Bootcamp', issuer: 'Qubika · 77 h via DataCamp', year: '2026' },
+  { id: 2, title: 'AWS Academy Graduate — Cloud Architecting', issuer: 'AWS Training and Certification', year: '2026' },
+  { id: 3, title: 'Introduction to MongoDB', issuer: 'MongoDB, Inc.', year: '2025' },
+  { id: 4, title: 'Scrum Foundation Professional Certification (SFPC)', issuer: 'CertiProf', year: '2024' },
+];
 
 export default function Experience() {
   const { t, language } = useLanguage();
   const education = educationData[language];
   const work = workData[language];
-  const certifications = certificationsData[language];
 
   return (
     <section id="experience" className="py-20 lg:py-32 relative">
