@@ -1,20 +1,23 @@
 import { useState, useEffect } from 'react';
 import { useLanguage } from '../i18n/LanguageContext';
+import type { Language } from '../i18n/translations';
 
-const downloadCV = async () => {
+// Shared with Hero: downloads the CV in the active language.
+export const downloadCV = async (language: Language) => {
+  const cvFile = `/CV-JuanCamiloAmorocho-${language === 'es' ? 'ES' : 'EN'}.pdf`;
   try {
-    const response = await fetch('/CV_JuanCamiloAmorocho_BW.pdf');
+    const response = await fetch(cvFile);
     const blob = await response.blob();
     const blobUrl = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = blobUrl;
-    link.download = 'CV_JuanCamiloAmorocho.pdf';
+    link.download = cvFile.slice(1);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
     URL.revokeObjectURL(blobUrl);
   } catch (err) {
-    window.open('/CV_JuanCamiloAmorocho_BW.pdf', '_blank');
+    window.open(cvFile, '_blank');
   }
 };
 
@@ -98,7 +101,7 @@ export default function Navbar() {
           <div className="flex items-center space-x-4">
             {/* CV Download Button (desktop only) */}
             <button
-              onClick={downloadCV}
+              onClick={() => downloadCV(language)}
               className="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-accent-cyan/40 text-accent-cyan hover:bg-accent-cyan/10 hover:border-accent-cyan transition-all duration-300 group"
               aria-label="Download CV"
             >

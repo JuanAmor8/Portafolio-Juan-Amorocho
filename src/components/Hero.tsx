@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { useLanguage } from '../i18n/LanguageContext';
+import { downloadCV } from './Navbar';
 
 export default function Hero() {
   const { t, language } = useLanguage();
@@ -8,8 +9,8 @@ export default function Hero() {
   const [loopNum, setLoopNum] = useState(0);
 
   const titles = language === 'es'
-    ? ['Ingeniero de Software', 'Desarrollador Full Stack', 'Desarrollador Backend', 'Desarrollador Frontend']
-    : ['Software Engineer', 'Full Stack Developer', 'Backend Developer', 'Frontend Developer'];
+    ? ['Ingeniero de Software', 'Desarrollador Full Stack', 'Ingeniero de Datos', 'Desarrollador Backend']
+    : ['Software Engineer', 'Full Stack Developer', 'Data Engineer', 'Backend Developer'];
 
   useEffect(() => {
     const currentTitle = titles[loopNum % titles.length];
@@ -47,23 +48,6 @@ export default function Hero() {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
-  const downloadCV = async () => {
-    try {
-      const response = await fetch('/CV_JuanCamiloAmorocho_BW.pdf');
-      const blob = await response.blob();
-      const blobUrl = URL.createObjectURL(blob);
-      const link = document.createElement('a');
-      link.href = blobUrl;
-      link.download = 'CV_JuanCamiloAmorocho.pdf';
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(blobUrl);
-    } catch (err) {
-      window.open('/CV_JuanCamiloAmorocho_BW.pdf', '_blank');
     }
   };
 
@@ -126,7 +110,7 @@ export default function Hero() {
                   {t.hero.contact}
                 </button>
                 <button
-                  onClick={downloadCV}
+                  onClick={() => downloadCV(language)}
                   className="btn-outline flex items-center justify-center gap-2 group"
                 >
                   <svg className="w-4 h-4 transition-transform duration-300 group-hover:translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -193,13 +177,13 @@ export default function Hero() {
 
               {/* Floating tech badges */}
               <div className="absolute -top-4 -right-4 bg-dark-900 border border-accent-cyan/30 rounded-lg px-3 py-2 animate-float">
-                <span className="text-accent-cyan font-mono text-sm">React</span>
+                <span className="text-accent-cyan font-mono text-sm">Next.js</span>
               </div>
               <div className="absolute -bottom-4 -left-4 bg-dark-900 border border-primary-500/30 rounded-lg px-3 py-2 animate-float animation-delay-400">
                 <span className="text-primary-400 font-mono text-sm">Python</span>
               </div>
               <div className="absolute top-1/2 -right-8 bg-dark-900 border border-accent-blue/30 rounded-lg px-3 py-2 animate-float animation-delay-600">
-                <span className="text-accent-blue font-mono text-sm">Java</span>
+                <span className="text-accent-blue font-mono text-sm">PostgreSQL</span>
               </div>
             </div>
           </div>
